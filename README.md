@@ -194,15 +194,15 @@ Day (sort key)       = CASE WHEN Day_of_Week = "Saturday" THEN 1 WHEN Day_of_Wee
 
 ## Tools
 
-Google Looker Studio (formerly Google Data Studio) · Google Sheets · Microsoft Excel · Python (pandas) for validation
+Google Looker Studio (formerly Google Data Studio) · Google Sheets · Microsoft Excel
 
 ---
 
 ## Author
 
-**Ahmed Ibrahim Elemam**
+**Ahmed Elemam**
 Computer and Automatic Control Engineering, Tanta University
-Data Analysis · SQL · Python · Power BI
+Data Analysis · SQL · Python · Power BI.
 Final project, Data Analysis internship at NextGen Institute
 
 Feedback and questions are welcome through GitHub issues.
